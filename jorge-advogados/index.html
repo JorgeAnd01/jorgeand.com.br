@@ -29,7 +29,20 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clam
 .vid{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 80px -30px #000}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9}
 </style>
+<style>
+.notice{display:flex;gap:14px;align-items:flex-start;margin:0 0 28px;padding:14px 18px;border:1px solid var(--gold);border-radius:12px;background:rgba(201,164,92,.08);font-size:15px;line-height:1.55;animation:glow 2.4s ease-in-out infinite}
+.notice .dot{flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--gold);animation:blink 1.2s ease-in-out infinite}
+.notice p{margin:0;color:var(--ink)}
+.notice b{color:var(--gold);font-weight:600}
+.notice a{color:var(--gold);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(201,164,92,0)}50%{box-shadow:0 0 0 4px rgba(201,164,92,.18)}}
+</style>
 <main class="wrap">
+<div class="notice" role="note">
+<span class="dot" aria-hidden="true"></span>
+<p><b>Aviso de privacidade:</b> esta página e o link de acesso serão removidos em até 15 dias (até <b>24/12/2026</b>), em conformidade com a LGPD e em respeito ao escritório Jorge Advogados Associados. Se preferir que eu retire o conteúdo imediatamente, basta <a href="mailto:j.and.cdu@gmail.com?subject=Remover%20p%C3%A1gina%20Jorge%20Advogados">me avisar por e-mail</a> e farei a remoção no mesmo dia.</p>
+</div>
 <p class="kick">Para Jorge Advogados Associados · vaga de Artificial Intelligence Specialist</p>
 <h1>Um plano prático de IA para o escritório, em 1 minuto</h1>
 <p class="lede">Os projetos de IA que já coloquei em produção, como seria um dia de trabalho no escritório e o plano dos primeiros 90 dias — sempre com supervisão humana, sigilo e LGPD.</p>
